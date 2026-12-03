@@ -118,7 +118,7 @@ filtruj_przystapienia = function(
   
   if (length(czescEgzaminu) > 0) {
     tob = tob %>%
-      group_by(.data$czesc_egzaminu, add = TRUE)
+      group_by(.data$czesc_egzaminu, .add = TRUE)
   }
 
   if (pierwsze) {
